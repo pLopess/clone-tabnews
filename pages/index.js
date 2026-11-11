@@ -1,10 +1,9 @@
 function Home() {
   return (
     <>
-      <h1>Te amo, bonitinha!</h1>
+      <h1>Em construção!</h1>
       <h2>
-        Eduardinha, não fica triste. É uma etapa da sua escalada e no final vai
-        tudo valer a pena. Não desiste e conta comigo!
+        Volte em breve...
       </h2>
     </>
   );
